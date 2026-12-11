@@ -179,10 +179,28 @@
     {
       "id": 7,
       "original": "When the weather is nice, I am into riding my bike or playing sports outside.",
-      "translation": "",
-      "feedback": [],
+      "translation": "khi thời tiết tốt, tôi đi xe đạp hoặc chơi thể thao ngoài trời",
+      "feedback": [
+        {
+          "type": "good",
+          "message": "Bản dịch nắm được ý chính của câu, dịch vế 'chơi thể thao ngoài trời' rất chuẩn xác và tự nhiên."
+        },
+        {
+          "type": "error",
+          "message": "Bỏ sót sắc thái biểu cảm của cụm từ 'am into' (rất thích, mê). Học viên chỉ dịch là 'tôi đi xe đạp', làm mất đi ý nghĩa thể hiện sở thích xuyên suốt cả đoạn văn."
+        },
+        {
+          "type": "error",
+          "message": "Cách dùng từ 'thời tiết tốt' chưa thực sự tự nhiên trong văn phong tiếng Việt thường nhật. Với 'nice weather', nên dịch là 'thời tiết đẹp' hoặc 'trời đẹp'."
+        },
+        {
+          "type": "error",
+          "message": "Lỗi chính tả/hình thức: Chưa viết hoa đầu câu ('khi') và thiếu dấu chấm kết thúc câu."
+        }
+      ],
       "keywords": [],
-      "status": "pending"
+      "status": "translated",
+      "score": 7.5
     },
     {
       "id": 8,
@@ -195,7 +213,7 @@
   ],
   "createdAt": "2026-05-22T07:27:58.441Z",
   "totalSentences": 9,
-  "translatedCount": 7,
+  "translatedCount": 8,
   "completed": false,
   "averageScore": 7.9
 }
